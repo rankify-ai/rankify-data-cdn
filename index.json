@@ -529,7 +529,7 @@
         "chemistry",
         "mathematics"
       ],
-      "lastUpdated": "2026-12-03T16:27:39.712Z",
+      "lastUpdated": "2026-06-27T10:47:05.585Z",
       "checksum": "3f086cdddc7b1e902227e0c1e0010f6d470e6de356aa8118c779526826014df9"
     },
     {
@@ -3133,7 +3133,7 @@
         "chemistry",
         "biology"
       ],
-      "lastUpdated": "2026-12-03T12:17:59.729Z",
+      "lastUpdated": "2026-05-24T11:44:50.302Z",
       "checksum": "dd8647ee80bdfa8d4998055b98b8837be95dc4b2c215f3cb3b9db301387af921"
     },
     {
@@ -3231,7 +3231,7 @@
         "biology",
         "chemistry"
       ],
-      "lastUpdated": "2026-12-03T12:28:29.333Z",
+      "lastUpdated": "2026-09-23T12:59:06.831Z",
       "checksum": "9cda721f096c1490010247d574bc895de19e979d201dd982d0509a25f209f808"
     },
     {
@@ -3329,7 +3329,7 @@
         "chemistry",
         "biology"
       ],
-      "lastUpdated": "2026-12-03T12:04:50.737Z",
+      "lastUpdated": "2026-09-16T09:39:02.447Z",
       "checksum": "902ca102e57eb1d8911be56ce3c966870db3e21a9ea71599eaf1596f99525f10"
     },
     {
@@ -3511,7 +3511,7 @@
         "chemistry",
         "biology"
       ],
-      "lastUpdated": "2026-12-03T12:04:16.816Z",
+      "lastUpdated": "2026-07-21T07:42:25.130Z",
       "checksum": "fc3a623a4bc2e7a2df5551e8e48fe51588e4b4cac3eb82ac9ede6210bc177ad9"
     },
     {
@@ -3525,8 +3525,8 @@
         "chemistry",
         "biology"
       ],
-      "lastUpdated": "2026-12-03T12:28:29.333Z",
-      "checksum": "415a8f2be6df700cc7a36f4b18cde2cfb8b21aa6369088186a40380705e51cb6"
+      "lastUpdated": "2026-09-07T07:59:43.737Z",
+      "checksum": "6147e2f80f7f2e2f050e851fb0839536ac06718aa7567193b4ed009cfbf58924"
     },
     {
       "key": "neet/2026/21june-s2",
@@ -3539,11 +3539,11 @@
         "chemistry",
         "biology"
       ],
-      "lastUpdated": "2026-12-03T12:28:29.333Z",
+      "lastUpdated": "2026-09-15T05:09:14.733Z",
       "checksum": "3deb420cd62b32bb970ae16dbb4d780fbd7ae6ab4db5d5c012a4977fd4eecd07"
     }
   ],
   "totalDatasets": 253,
   "totalQuestions": 25443,
-  "lastRebuilt": "2026-12-03T17:17:05.446Z"
+  "lastRebuilt": "2026-12-03T17:39:56.397Z"
 }
