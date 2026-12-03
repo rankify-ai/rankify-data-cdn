@@ -379,20 +379,6 @@
       "checksum": "e6005e7760ec95cc21fa97a18dcbbd85a8062c846cc7ab4e9391fdc30dc76598"
     },
     {
-      "key": "jeeadv/2025/18may-s2",
-      "exam": "jeeadv",
-      "year": 2025,
-      "shift": "18may-s2",
-      "total": 48,
-      "subjects": [
-        "physics",
-        "chemistry",
-        "mathematics"
-      ],
-      "lastUpdated": "2026-08-11T17:32:34.129Z",
-      "checksum": "df452597373825e3270d1fdc237d16ff234235307065d2585a519264a1604fcb"
-    },
-    {
       "key": "jeeadv/2026/17may-s1",
       "exam": "jeeadv",
       "year": 2026,
@@ -3557,7 +3543,7 @@
       "checksum": "3deb420cd62b32bb970ae16dbb4d780fbd7ae6ab4db5d5c012a4977fd4eecd07"
     }
   ],
-  "totalDatasets": 254,
-  "totalQuestions": 25491,
-  "lastRebuilt": "2026-10-18T14:36:28.303Z"
+  "totalDatasets": 253,
+  "totalQuestions": 25443,
+  "lastRebuilt": "2026-12-03T17:17:05.446Z"
 }
