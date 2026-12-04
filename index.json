@@ -3653,6 +3653,76 @@
       ],
       "lastUpdated": "2026-12-04T11:47:20.047Z",
       "checksum": "b9206c60efe4861ed0dfe9fdabdb015f8333612cebe8a95443245966a207c7b1"
+    },
+    {
+      "key": "jeeadv/2010/p1",
+      "exam": "jeeadv",
+      "year": 2010,
+      "shift": "p1",
+      "total": 84,
+      "subjects": [
+        "physics",
+        "chemistry",
+        "mathematics"
+      ],
+      "lastUpdated": "2026-12-04T12:04:19.019Z",
+      "checksum": "40e4fdb89c7036200c80c35454358fcd665787ff773426fa1a07293ca54082fa"
+    },
+    {
+      "key": "jeeadv/2010/p2",
+      "exam": "jeeadv",
+      "year": 2010,
+      "shift": "p2",
+      "total": 57,
+      "subjects": [
+        "physics",
+        "chemistry",
+        "mathematics"
+      ],
+      "lastUpdated": "2026-12-04T12:04:24.832Z",
+      "checksum": "92d45b9766a96c8ab673fe6fcc3a5695f5fef990ca5011ac3c5958c9e8a8fe53"
+    },
+    {
+      "key": "jeeadv/2011/p1",
+      "exam": "jeeadv",
+      "year": 2011,
+      "shift": "p1",
+      "total": 69,
+      "subjects": [
+        "physics",
+        "chemistry",
+        "mathematics"
+      ],
+      "lastUpdated": "2026-12-04T12:04:29.308Z",
+      "checksum": "aae1cd672677d61cbb335a4b96ae3dd0b1598c26935072e950030d2b98c009ff"
+    },
+    {
+      "key": "jeeadv/2011/p2",
+      "exam": "jeeadv",
+      "year": 2011,
+      "shift": "p2",
+      "total": 60,
+      "subjects": [
+        "physics",
+        "chemistry",
+        "mathematics"
+      ],
+      "lastUpdated": "2026-12-04T12:04:34.812Z",
+      "checksum": "94d87e5ff70e1ef2d8b0f54a60852b5fa7321f49dbd653c91b89a13f7541b8f9"
+    },
+    {
+      "key": "jeeadv/2009/p1",
+      "exam": "jeeadv",
+      "year": 2009,
+      "shift": "p1",
+      "total": 60,
+      "subjects": [
+        "physics",
+        "chemistry",
+        "mathematics"
+      ],
+      "lastUpdated": "2026-12-04T12:05:19.470Z",
+      "checksum": "dd64d271c40a3c51505a52f082a6032b73fc0b126b392864424c7dbe1165eb06"
     }
   ],
   "totalDatasets": 253,
