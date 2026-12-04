@@ -3737,6 +3737,20 @@
       ],
       "lastUpdated": "2026-09-15T05:09:14.733Z",
       "checksum": "3deb420cd62b32bb970ae16dbb4d780fbd7ae6ab4db5d5c012a4977fd4eecd07"
+    },
+    {
+      "key": "jeemain/2012/s1",
+      "exam": "jeemain",
+      "year": 2012,
+      "shift": "s1",
+      "total": 90,
+      "subjects": [
+        "physics",
+        "chemistry",
+        "mathematics"
+      ],
+      "lastUpdated": "2026-12-04T12:39:21.467Z",
+      "checksum": "6322766e6c422be9d2e08d6ebf691113f7379fc0d37067f60d92578239aa0a0e"
     }
   ],
   "totalDatasets": 267,
